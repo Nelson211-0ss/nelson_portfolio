@@ -26,6 +26,11 @@ input, button, select, textarea,
   font-family: "Google Sans Flex", -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
+/* Tighter line spacing for body text (theme default is 1.8) */
+body {
+  line-height: 1.6;
+}
+
 h1, h2, h3, h4, h5, h6,
 .h1, .h2, .h3, .h4, .h5, .h6,
 .heading-section h1.big,
@@ -195,7 +200,7 @@ body {
 .ict-project-card .desc p {
   color: #999999;
   font-size: 14px;
-  line-height: 1.7;
+  line-height: 1.6;
   margin-bottom: 0.75rem;
   text-align: justify;
   text-transform: none;
@@ -238,7 +243,7 @@ body {
 .governance-card .desc p {
   color: #999999;
   font-size: 14px;
-  line-height: 1.7;
+  line-height: 1.6;
   text-align: justify;
   text-transform: none;
   letter-spacing: normal;
@@ -329,7 +334,7 @@ body {
   margin-bottom: 0.75rem;
   color: #999999;
   font-size: 15px;
-  line-height: 1.7;
+  line-height: 1.6;
   text-align: justify;
 }
 
@@ -350,7 +355,7 @@ body {
 
 .achievement-list li {
   font-size: 15px;
-  line-height: 1.7;
+  line-height: 1.6;
   margin-bottom: 1rem;
   text-align: justify;
   align-items: flex-start !important;
@@ -371,7 +376,7 @@ body {
 .value-proposition-text {
   color: rgba(255, 255, 255, 0.85);
   font-size: 17px;
-  line-height: 1.8;
+  line-height: 1.6;
   margin-bottom: 1.5rem;
   text-align: justify;
 }
@@ -1007,7 +1012,7 @@ body {
 .website-cta-text {
   color: #999999;
   font-size: 17px;
-  line-height: 1.7;
+  line-height: 1.6;
   margin-bottom: 1.5rem;
   max-width: 540px;
 }
